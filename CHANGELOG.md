@@ -6,6 +6,15 @@ This file records notable changes to the Manifesto repository. Per the transpare
 
 ---
 
+## 2026-12-02（地図の位置、商用の説明、12月の現在地）
+
+- 2.5.5 に、下書き（mos-creative）と動画の組立（mos-video）は実行の手前で止まる、という段落を日英で足した。理由：その二つを公開しているのに、地図の上の説明が無かった。投稿・入稿・予約配信の経路は持たない、という境界は変えていない。
+- `docs/SERVICE_STRUCTURE.md` の商用の内訳（プラン名、業態、BPO）を消し、「構成と料金は marketing-os.jp を参照」の一行にした。理由：商用の文言をこのリポジトリで決めず、食い違った説明を残さない。版の表は 2026-12-02 の npm latest に合わせた。
+- 第 5 章の現在地を 2026年12月にした。判断の照合の型、広告の判断ログからの下書き、mos-kit 0.3.0 の取得先の制限を書いた。E2 と E3 は今はやらない。
+- Added a Japanese and English paragraph to 2.5.5: drafts (mos-creative) and video assembly (mos-video) stop before execution. Rationale: those two are public, and the map did not say where they stand. The boundary is unchanged: no posting, submission, or scheduled delivery.
+- Removed the commercial breakdown (plan names, business types, BPO) from `docs/SERVICE_STRUCTURE.md` and left one line pointing to marketing-os.jp. Rationale: this repository does not decide commercial wording, and a conflicting description should not stay public. The version table matches npm latest on 2026-12-02.
+- Moved Chapter 5's "where we are" to December 2026, including the decision-record type, ads decision-log drafts, and the public-host fetch limit in mos-kit 0.3.0. E2 and E3 are not being built now.
+
 ## 2026-11-13（作業用の資料を非公開へ移す）
 
 - 実装と作業手順のための資料9本を、このリポジトリから非公開のリポジトリへ移した。移したファイル：`implementation_blueprint_v2.md`・`implementation_master_v1.md`・`n0_execution_runbook_v1.md`・`remaining_nodes_completion_v1.md`・`next_phase_manifesto_sync_n1_v1.md`・`next_phase_manifesto_sync_n2_v1.md`・`phase5_ads_prep_seo_v1.md`・`phase6_ads_impl_v1.md`・`phase7_social_impl_v1.md`。理由：作業用の資料は非公開で管理する。公開のロードマップ（`master_roadmap_v3.md`）は残す。
