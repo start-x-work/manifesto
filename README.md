@@ -306,7 +306,7 @@ SEO 編 v1.2(N1):公開(2026年9月)。
 利用者向けクイックスタート: [docs/QUICKSTART.md](./docs/QUICKSTART.md)（CLI・Web BYOK・GSC/Yahoo 連携手順）。
 運用設計(BYOK): 各 Web UI の AI API キー・GSC OAuth・Yahoo トークンは利用者がブラウザに保存（sessionStorage）。運営側の Cloudflare AI Secrets は不要。
 エージェント連携(read専用・MCP):計画中(2026年7月時点、着手前)。
-  商用 Marketing-OS 側に、KPI・意思決定ログなどを read-only で参照できる MCP サーバーを追加する計画。OAuth 2.1 + PKCE、`mcp:read` スコープのみを発行し、書き込みツールは型レベルで定義しない(readOnly-first)。OSS 三本柱の診断 CLI・Web とは別レイヤーであり、公開済み機能への変更はない。
+  商用 Marketing-OS 側に、KPI・意思決定ログなどを read-only で参照できる MCP サーバーを追加する計画。OAuth 2.1 + PKCE、`mcp:read` スコープのみを発行し、書き込みツールは型レベルで定義しない(readOnly-first)。OSS 三本柱の診断 CLI・Web とは別レイヤーであり、公開済み機能への変更はない。OSS の統合 CLI にある `marketing-os mcp` は、公開している診断を手元の標準入出力で呼ぶ層です。商用の台帳を読む MCP とは別です。
 
 粗い位相と Gate の詳細は [Start-X OSS マスターロードマップ v3.0](./master_roadmap_v3.md) も参照。月固定のスケジュールではなく、Gate（完成度）で進行を判断する。優先順位が入れ替わる場合は、ロードマップ上で理由を明示する。
 
@@ -351,7 +351,7 @@ SEO pillar v1.2 (N1): published (September 2026).
 User quickstart: [docs/QUICKSTART.md](./docs/QUICKSTART.md) (CLI, Web BYOK, GSC/Yahoo).
 Operations (BYOK): AI keys, GSC OAuth, and Yahoo tokens are stored in the user’s browser (sessionStorage). No operator-side Cloudflare AI secrets required.
 Agent integration (read-only, MCP): planned (as of July 2026, not yet started).
-  We plan to add an MCP server on the commercial Marketing-OS side that exposes KPIs and decision logs read-only. OAuth 2.1 + PKCE, issuing only an `mcp:read` scope; write tools are not defined at the type level (readOnly-first). This is a separate layer from the OSS pillars' diagnostic CLI/Web — the already-published functionality is unchanged.
+  We plan to add an MCP server on the commercial Marketing-OS side that exposes KPIs and decision logs read-only. OAuth 2.1 + PKCE, issuing only an `mcp:read` scope; write tools are not defined at the type level (readOnly-first). This is a separate layer from the OSS pillars' diagnostic CLI/Web — the already-published functionality is unchanged. `marketing-os mcp` in the OSS unified CLI is a local stdio layer that calls the published diagnostics. It is separate from the commercial MCP that reads the commercial ledger.
 
 For gates and finer-grained tracking, see the [Start-X OSS Master Roadmap v3.0](./master_roadmap_v3.md). We track progress by gates rather than fixed monthly dates. If priorities shift, we will state the reason on the roadmap itself.
 
