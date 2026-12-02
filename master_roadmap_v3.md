@@ -59,7 +59,7 @@
 
 ## 1.1 2026年12月の現在地
 
-上の表は 2026年6月21日の記録として残す。12月2日の npm latest は、mos-kit 0.3.0、mos-seo 1.2.0、marketing-os-seo-core 1.2.0、mos-ads 0.2.0、mos-social 0.2.0、marketing-os 0.1.2、mos-creative 0.1.0。mos-video の配布版は pyproject の 1.1.0。判断の照合の型は mos-kit にある。E2 と E3 は今はやらない。
+上の表は 2026年6月21日の記録として残す。12月2日の npm latest は、mos-kit 0.3.1、mos-seo 1.2.1、marketing-os-seo-core 1.2.1、mos-ads 0.3.1、mos-social 0.3.1、marketing-os 0.1.3、mos-creative 0.1.1。mos-video の配布版は pyproject の 1.1.0。広告と SNS は確かめる点を出し、広告は手元の2つの書き出しを比べ、SNS は手元の書き出しか Bluesky の公開 API を読む。統合 CLI は判断の記録を手元に置き、診断を標準入出力で読む。書き込みの道具は無い。E2 と E3 は今はやらない。
 
 ---
 
@@ -127,22 +127,24 @@
 
 ## 4. 次にやること(クリティカルパス)
 
-**OSS 3 柱 + 統合 CLI の v0.1 スコープは完了。** npm 最新版:
+**OSS 3 柱 + 統合 CLI の v0.1 スコープは完了。** 2026年12月2日の npm latest:
 
 | パッケージ | 版 |
 |---|---|
-| `@start-x-work/mos-kit` | 0.1.0 |
-| `@start-x-work/mos-seo` | 1.1.1 |
-| `@start-x-work/mos-ads` | 0.1.2 |
-| `@start-x-work/mos-social` | 0.1.1 |
-| `@start-x-work/marketing-os` | 0.1.1 |
+| `@start-x-work/mos-kit` | 0.3.1 |
+| `@start-x-work/mos-seo` | 1.2.1 |
+| `@start-x-work/marketing-os-seo-core` | 1.2.1 |
+| `@start-x-work/mos-ads` | 0.3.1 |
+| `@start-x-work/mos-social` | 0.3.1 |
+| `@start-x-work/mos-creative` | 0.1.1 |
+| `@start-x-work/marketing-os` | 0.1.3 |
 
 ### 任意の次フェーズ
 
 1. **E3 横断 docs サイト** — QUICKSTART 群を統合（Coming Soon。現状は GitHub 上の md で代替）
 2. **E2 mos-kit-web** — 3 編 Web の共通 UI 抽出
 3. **コミュニティ運用** — metrics 週次記録、Issue/Discussion の継続
-4. **エージェント連携（read専用・MCP）** — 商用 Marketing-OS 側で計画中（着手前）。OAuth 2.1 + PKCE、`mcp:read` スコープのみ発行、書き込みツールは型レベルで定義しない。OSS三本柱の診断機能とは別レイヤーで、公開済みの CLI/Web に変更はない。
+4. **エージェント連携（read専用・MCP）** — 商用 Marketing-OS 側で計画中（着手前）。OAuth 2.1 + PKCE、`mcp:read` スコープのみ発行、書き込みツールは型レベルで定義しない。OSS の `marketing-os mcp` は、公開している診断を手元の標準入出力で呼ぶ層で、商用の台帳を読む MCP とは別。書き込みの道具は無い。
 
 利用者向け入口: [docs/QUICKSTART.md](./docs/QUICKSTART.md)
 

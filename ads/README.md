@@ -8,7 +8,7 @@
 
 ### v0.1 の位置づけ（2026年 — 公開済み）
 
-SEO 編・mos-kit 共通基盤の上に、広告編を **CLI + Web UI** として公開済み。`@start-x-work/mos-ads`（npm 0.2.0）として、診断・評価・ログ構造化に限定する。
+SEO 編・mos-kit 共通基盤の上に、広告編を **CLI + Web UI** として公開済み。`@start-x-work/mos-ads`（npm 0.3.1）として、診断・評価・ログ構造化に限定する。手元の2つの書き出しの差分は出せる。その差分に良し悪しは付けない。
 
 ### v0.1 で提供するもの
 
@@ -40,7 +40,7 @@ Ad operations oscillate between in-house control and agency dependence. In-house
 
 ### v0.1 status (2026 — published)
 
-With the SEO pillar and `@start-x-work/mos-kit` in place, Ads is **live** as CLI + Web UI. npm `@start-x-work/mos-ads` 0.2.0 — diagnosis, evaluation, and structured decision logs only. Creative review lists points to check and does not assign scores.
+With the SEO pillar and `@start-x-work/mos-kit` in place, Ads is **live** as CLI + Web UI. npm `@start-x-work/mos-ads` 0.3.1 — diagnosis, evaluation, and structured decision logs only. Creative review lists points to check and does not assign scores. Two local exports can be compared, and that comparison does not judge the change.
 
 ### What v0.1 ships
 

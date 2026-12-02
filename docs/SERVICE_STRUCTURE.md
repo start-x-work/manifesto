@@ -6,10 +6,10 @@ Marketing-OS OSS の公開形態を、利用者向けに整理した一覧です
 
 | パッケージ | npm | 役割 |
 |---|---|---|
-| `@start-x-work/mos-kit` | 0.3.0 | AI 抽象層、errors、ReadOnlyPlatform、判断の照合の型（decision-record/v1）、公開ホスト以外を拒む取得 |
-| `@start-x-work/marketing-os` | 0.1.2 | 統合 CLI（`marketing-os seo|ads|social`） |
-| `@start-x-work/marketing-os-seo-core` | 1.2.0 | SEO 編の監査ロジック（ライブラリ。GEO／LLMO 監査は `./geo` サブパス） |
-| `@start-x-work/mos-creative` | 0.1.0 | ブリーフから下書き。承認は人。投稿の経路は無い |
+| `@start-x-work/mos-kit` | 0.3.1 | AI 抽象層、errors、ReadOnlyPlatform、判断の照合の型（decision-record/v1）、公開ホスト以外を拒む取得、`mos-kit doctor` |
+| `@start-x-work/marketing-os` | 0.1.3 | 統合 CLI（`marketing-os seo|ads|social`）。判断の記録は手元のファイル。`mcp` は読み取りだけ |
+| `@start-x-work/marketing-os-seo-core` | 1.2.1 | SEO 編の監査ロジック（ライブラリ。GEO／LLMO 監査は `./geo` サブパス） |
+| `@start-x-work/mos-creative` | 0.1.1 | ブリーフから下書き。表現の気づき。承認は人。投稿の経路は無い |
 | mos-video | 1.1.0（pyproject） | 人が渡した素材の組立。npm パッケージではない |
 | forecast-manifesto | npm の `@forecast-manifesto/*` | 需要予測の計算方法。式の本体はこの表の版管理の外 |
 
@@ -17,9 +17,9 @@ Marketing-OS OSS の公開形態を、利用者向けに整理した一覧です
 
 | 編 | CLI (npm) | Web UI | 主な機能 |
 |---|---|---|---|
-| SEO | `@start-x-work/mos-seo` 1.2.0 | [marketing-os-seo.pages.dev](https://marketing-os-seo.pages.dev) | LLMO/サイト診断、ブリーフ、キーワードマップ、`llms.txt` の草案出力 |
-| Ads | `@start-x-work/mos-ads` 0.2.0 | [marketing-os-ads.pages.dev](https://marketing-os-ads.pages.dev) | 構造診断、確かめる点、Yahoo 読み取り |
-| Social | `@start-x-work/mos-social` 0.2.0 | [marketing-os-social.pages.dev](https://marketing-os-social.pages.dev) | 投稿の確かめる点、カレンダー診断、アカウント診断 |
+| SEO | `@start-x-work/mos-seo` 1.2.1 | [marketing-os-seo.pages.dev](https://marketing-os-seo.pages.dev) | LLMO/サイト診断、ブリーフ、キーワードマップ、`llms.txt` の草案出力 |
+| Ads | `@start-x-work/mos-ads` 0.3.1 | [marketing-os-ads.pages.dev](https://marketing-os-ads.pages.dev) | 構造診断、確かめる点、Yahoo 読み取り、手元の2つの書き出しの差分 |
+| Social | `@start-x-work/mos-social` 0.3.1 | [marketing-os-social.pages.dev](https://marketing-os-social.pages.dev) | 投稿の確かめる点、カレンダー診断、手元の書き出しか Bluesky 公開 API のアカウント診断 |
 
 ## Web 運用（BYOK）
 
