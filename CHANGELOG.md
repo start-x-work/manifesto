@@ -6,6 +6,11 @@ This file records notable changes to the Manifesto repository. Per the transpare
 
 ---
 
+## 2026-12-02（npm latest を公開後の版に合わせる）
+
+- 第 5 章の現在地、`master_roadmap_v3.md`、`docs/SERVICE_STRUCTURE.md`、広告編の版の表記を、同日に npm へ出た latest に合わせた。mos-kit 0.3.1、mos-seo 1.2.1、marketing-os-seo-core 1.2.1、mos-ads 0.3.1、mos-social 0.3.1、mos-creative 0.1.1、marketing-os 0.1.3。理由: 朝の現在地は公開前の版を書いており、「npm latest はまだ広告 0.2.0・SNS 0.2.0」が事実と違っていた。6月の完了記録（v0.1 の版）は残した。E2 と E3 は今はやらない。
+- Brought the December "where we are" note, `master_roadmap_v3.md`, `docs/SERVICE_STRUCTURE.md`, and the Ads pillar version line in line with the versions published to npm the same day: mos-kit 0.3.1, mos-seo 1.2.1, marketing-os-seo-core 1.2.1, mos-ads 0.3.1, mos-social 0.3.1, mos-creative 0.1.1, and marketing-os 0.1.3. Rationale: the morning note still said npm latest was ads 0.2.0 and social 0.2.0, which was no longer true. The June completion record (the v0.1 versions) stays. E2 and E3 are not being built now.
+
 ## 2026-12-02（OSS の手元 MCP と、商用の MCP を分ける）
 
 - 第 5 章に、OSS の `marketing-os mcp` は公開している診断を手元の標準入出力で呼ぶ層であり、商用の台帳を読む MCP とは別だ、と日英で足した。理由：商用側の MCP を計画として書いたまま、OSS に手元の読み取り口を足すと、同じものに読める。境界は変えていない。書き込みの道具は定義しない。
