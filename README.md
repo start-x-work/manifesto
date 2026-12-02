@@ -126,6 +126,8 @@ For detailed commitments and explicit non-goals, read each category README: [SEO
 
 この位置取りは、第 3 章で述べる境界線と同じ原則から導かれている。OSS は素材と型を提供し、商用は運用と責任の束ね方を提供する。どちらも「意思決定の所在を利用者の側に残す」ために設計されており、実行を代行しないことはその設計上の帰結である。実行を代行しない一方で、人が承認した判断に限り、それを既存のタスク管理へ「タスク」として渡すことは境界の内側とする（第 3 章）——判断を実行へ手渡す最後の一歩だけを、人の承認を条件に橋渡しする。地図の上の位置と、OSS と商用の境界線は、別々の決定ではなく同じ一つの決定の二つの面である。
 
+生成型に近い道具も、私たちは公開している。ブリーフから下書きを作る mos-creative と、人が渡した企画・台本・画像を動画に組み立てる mos-video である。どちらも、出すのは下書きと組立までで、承認は人が行い、投稿・入稿・予約配信の経路は持たない。作る速さを足しても、何を選び、なぜ選んだかは人の側に残す。地図の上では、実行型の手前で止まる生成の補助として置く。
+
 ### 2.5.6 確かめる問い
 
 自分たちのツール構成をこの地図に置いてみるために、次の三つの問いを勧める。
@@ -193,6 +195,8 @@ This is not a stance against execution. Other tools execute; we take the ground 
 Placed on the map, our offerings look like this. The three OSS pillars (SEO, Ads, Social) provide diagnosis, evaluation, and structuring—the entry point of observation and the skeleton of decision-structuring—as forkable material. Commercial Marketing-OS provides the integrated experience for running that skeleton at organizational scale. On neither side do we take on execution.
 
 This position follows from the same principle as the boundary in Chapter 3. Open source offers material and patterns; commercial offers how operations and accountability are bundled. Both are designed to keep ownership of decisions on the user's side, and not executing on your behalf is a consequence of that design. While we do not execute on your behalf, handing a human-approved decision to an existing task manager as a "task" is inside the boundary (Chapter 3)—bridging only the last step from decision to execution, and only on human approval. Our place on the map and the OSS–commercial boundary are not separate decisions; they are two faces of the same one.
+
+We also publish tools that sit close to generation. mos-creative makes a draft from a brief, and mos-video assembles a video from a plan, a script, and images a person hands over. Both stop at the draft and the assembly. A person approves them. They have no path for posting, submission, or scheduled delivery. Adding speed of making still leaves what to choose, and why, on the person's side. On the map, we place them as generation support that stops before execution.
 
 ### 2.5.6 Questions to Ask
 
@@ -308,7 +312,7 @@ SEO 編 v1.2(N1):公開(2026年9月)。
 
 日程は前提であり変更されうる。前倒し・後ろ倒しいずれの場合も、判断の理由をこのロードマップ上で明示する。今回 Phase 3・4 を前倒しできたのは、SEO 編の実装が想定より順調に進んだためである。Phase 5〜7 と統合 CLI も同じ理由——共通基盤（mos-kit）の抽出と実装の並列化により、各編が SEO 編の土台を再利用できたこと——で前倒しとなった。
 
-現在地（2026年9月）: OSS 三本柱（SEO / 広告 / SNS）と統合 CLI の v0.1 スコープは完了済み。加えて、クリエイティブ編（mos-creative v0.1・npm 公開済み）と動画編（mos-video v1.0・公開）を新たに公開した。別系統の「設計と編集」シリーズ第2弾として、需要予測・顧客生涯価値の計算方法を公開する forecast-manifesto も公開・継続開発中である。次フェーズは、(1) 横断 docs サイト（E3・任意・未着手。現状は QUICKSTART 群で代替）、(2) 三編 Web の共通 UI 抽出（E2・任意）、(3) コミュニティ運用の継続（metrics 週次記録・Issue / Discussion 対応）、(4) 商用 Marketing-OS 側でのエージェント連携（read専用・MCP、計画中・着手前）である。いずれも日程は前提であり変更されうる。
+現在地（2026年12月）: 9月までの公開（三本柱、統合 CLI、mos-creative、mos-video、forecast-manifesto）に加え、`mos-kit` 0.3.0 を npm に出した。この版には判断の照合の型（decision-record/v1）、AI の接続先の更新、取得先を公開ホストに限る制限が入っている。広告の判断ログから、その型の下書きを出せる。広告と SNS の次の版では、AI の点数をやめ、観点ごとの確かめる点に変える（その版はリポジトリにあり、npm の latest はまだ広告 0.2.0・SNS 0.2.0）。横断 docs サイト（E3）と三編 Web の共通 UI 抽出（E2）は、今はやらない。
 
 変更履歴: ロードマップと本文の変更は、理由を添えて [CHANGELOG.md](./CHANGELOG.md) に記録する。直近では 2026年9月に、需要予測（forecast-manifesto）のロードマップ追加、地図章（第 2.5 章）への「二つの観点」の追加、境界章（第 3 章）での判断のタスク連携（承認必須）の開示を行い、SEO 編 v1.2（監査ロジックの正本化と core ライブラリの初公開）と、商用側での取り込みが開発ブランチまで進んだこと（本番は未反映）、需要予測（forecast-manifesto）の新しい版（記憶・価格の2パッケージの新規公開を含む）を反映した（理由は CHANGELOG を参照）。
 
@@ -353,7 +357,7 @@ For gates and finer-grained tracking, see the [Start-X OSS Master Roadmap v3.0](
 
 Dates are assumptions and may change. Whenever we move ahead or defer, we will explain the rationale here. Phase 3 and 4 shipped early because SEO implementation progressed faster than expected. Phases 5–7 and the unified CLI shipped early for the same reason: extracting the shared foundation (mos-kit) and parallelizing implementation let each pillar reuse the SEO groundwork.
 
-Where we are (September 2026): the v0.1 scope for the three OSS pillars (SEO / Ads / Social) and the unified CLI is complete. In addition, we published the Creative pillar (mos-creative v0.1, on npm) and the Video pillar (mos-video v1.0). As a separate "design and editing" series (volume two), forecast-manifesto — which publishes the methods for demand forecasting and customer lifetime value — is also published and in active development. Next up: (1) a cross-repository docs site (E3, optional, not started; QUICKSTART docs serve in the meantime), (2) shared web UI extraction across the three pillars (E2, optional), (3) ongoing community operations (weekly metrics, Issues / Discussions), and (4) agent integration on the commercial Marketing-OS side (read-only, MCP; planned, not yet started). All dates remain assumptions and may change.
+Where we are (December 2026): on top of what was public by September (the three pillars, the unified CLI, mos-creative, mos-video, and forecast-manifesto), `mos-kit` 0.3.0 is on npm. That release carries the decision-record type (decision-record/v1), updated AI connection targets, and a limit that fetches only public hosts. An ads decision log can emit a draft of that type. The next ads and social releases stop using AI scores and list a point to check for each aspect (that change is in the repositories; npm latest is still ads 0.2.0 and social 0.2.0). A cross-repository docs site (E3) and shared web UI extraction (E2) are not being built now.
 
 Change log: roadmap and body changes are recorded with rationale in [CHANGELOG.md](./CHANGELOG.md). Most recently, in September 2026 we added demand forecasting (forecast-manifesto) to the roadmap, added the "Two Lenses" subsection to the Map chapter (2.5), disclosed the human-approved task handoff in the Boundary chapter (Chapter 3), and reflected SEO pillar v1.2 (canonical audit logic and the first publish of the core library) along with its adoption on the commercial side, completed up to the development branch but not yet in production, and the new demand-forecasting (forecast-manifesto) release, including two newly published packages (memory and price) — see CHANGELOG for the rationale.
 

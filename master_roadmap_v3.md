@@ -57,6 +57,10 @@
 
 **観察:** Cursor + AI支援により、実装速度が当初想定の数倍。月固定スケジュールは無意味なので、本書では**「実績 + 残作業」**で管理する。
 
+## 1.1 2026年12月の現在地
+
+上の表は 2026年6月21日の記録として残す。12月2日の npm latest は、mos-kit 0.3.0、mos-seo 1.2.0、marketing-os-seo-core 1.2.0、mos-ads 0.2.0、mos-social 0.2.0、marketing-os 0.1.2、mos-creative 0.1.0。mos-video の配布版は pyproject の 1.1.0。判断の照合の型は mos-kit にある。E2 と E3 は今はやらない。
+
 ---
 
 ## 2. 更新後のロードマップ(実進行ベース)

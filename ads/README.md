@@ -8,13 +8,13 @@
 
 ### v0.1 の位置づけ（2026年 — 公開済み）
 
-SEO 編・mos-kit 共通基盤の上に、広告編 v0.1 を **CLI + Web UI** として公開済み。`@start-x-work/mos-ads`（npm 0.1.2）として、診断・評価・ログ構造化に限定する。
+SEO 編・mos-kit 共通基盤の上に、広告編を **CLI + Web UI** として公開済み。`@start-x-work/mos-ads`（npm 0.2.0）として、診断・評価・ログ構造化に限定する。
 
 ### v0.1 で提供するもの
 
 1. **キャンペーン構造診断** — 設計上の問題点を診断する（実行・入稿はしない）
 2. **配信判断ログ** — 人間の判断を構造化して記録する
-3. **クリエイティブ評価** — 再現可能な評価手続き（生成はしない）
+3. **クリエイティブの確かめる点** — 観点ごとのメモ。点数は付けない。新しいコピーは生成しない
 4. **プラットフォーム読み取り（限定）** — Yahoo! 広告 API（`platform yahoo` CLI + Web BYOK）。読み取り専用。
 
 実装リポジトリ: [marketing-os-ads](https://github.com/start-x-work/marketing-os-ads)  
@@ -40,7 +40,7 @@ Ad operations oscillate between in-house control and agency dependence. In-house
 
 ### v0.1 status (2026 — published)
 
-With the SEO pillar and `@start-x-work/mos-kit` in place, Ads v0.1 is **live** as CLI + Web UI. npm `@start-x-work/mos-ads` 0.1.2 — diagnosis, evaluation, and structured decision logs only.
+With the SEO pillar and `@start-x-work/mos-kit` in place, Ads is **live** as CLI + Web UI. npm `@start-x-work/mos-ads` 0.2.0 — diagnosis, evaluation, and structured decision logs only. Creative review lists points to check and does not assign scores.
 
 ### What v0.1 ships
 
