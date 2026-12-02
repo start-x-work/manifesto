@@ -6,6 +6,11 @@ This file records notable changes to the Manifesto repository. Per the transpare
 
 ---
 
+## 2026-12-02（OSS の手元 MCP と、商用の MCP を分ける）
+
+- 第 5 章に、OSS の `marketing-os mcp` は公開している診断を手元の標準入出力で呼ぶ層であり、商用の台帳を読む MCP とは別だ、と日英で足した。理由：商用側の MCP を計画として書いたまま、OSS に手元の読み取り口を足すと、同じものに読める。境界は変えていない。書き込みの道具は定義しない。
+- Chapter 5 now says, in Japanese and English, that `marketing-os mcp` calls the published OSS diagnostics over local stdio and is separate from the commercial MCP that reads the commercial ledger. Rationale: a local OSS reader and the planned commercial ledger reader would otherwise look like the same thing. The boundary is unchanged. No write tool is defined.
+
 ## 2026-12-02（地図の位置、商用の説明、12月の現在地）
 
 - 2.5.5 に、下書き（mos-creative）と動画の組立（mos-video）は実行の手前で止まる、という段落を日英で足した。理由：その二つを公開しているのに、地図の上の説明が無かった。投稿・入稿・予約配信の経路は持たない、という境界は変えていない。
